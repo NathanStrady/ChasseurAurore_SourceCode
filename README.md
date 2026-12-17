@@ -34,7 +34,7 @@ Developed in collaboration with:
 
 - **Grid System:** Developed a grid-based system supporting pathfinding, editing, and interaction, serving as the foundation for the game's tactical gameplay.
 
-- **Grid Character Controller:** Developed a controller allowing players to interact with and control characters directly on the tactical grid.
+- **Grid Interaction:** Developed a controller allowing players to interact with and control characters directly on the tactical grid.
 
 # Technologies
 
