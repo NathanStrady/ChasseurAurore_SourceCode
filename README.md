@@ -1,10 +1,8 @@
 # Le Chasseur d'Aurore
 
-Le Chasseur d'Aurore is a fifth-year student game development project created at Rubika.
+**Le Chasseur d'Aurore** is a fifth-year student game development project created at **Rubika**.
 
-# Pitch
-
-
+It is a **single-player tactical roguelite** featuring an expedition-based progression system inspired by *Slay the Spire* and a tactical combat system inspired by *Into the Breach*.
 
 # Collaborators
 
@@ -38,8 +36,6 @@ Developed in collaboration with:
 
 # Technologies
 
-Unreal Engine
-
-C++
-
-Blueprint
+- Unreal Engine
+- C++
+- Blueprint
