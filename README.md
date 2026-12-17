@@ -11,7 +11,7 @@ Le Chasseur d'Aurore is a fifth-year student game development project created at
 Developed in collaboration with:
 
 - Game Programmers : 
-  - [Clément LI](LinkedIn URL) — [UI Programmer - Help develop the AI behaviour of the game]
+  - [Clément LI](https://www.linkedin.com/in/cl%C3%A9ment-li-a793b4222/) — [UI Programmer - Help develop the AI behaviour of the game]
 
 - Game Designers :
   - [Samuel NAUD](https://www.linkedin.com/in/s-naud/) — [Vision Owner - Lead Game Designer - System Designer]
