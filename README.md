@@ -12,17 +12,17 @@ Developed in collaboration with:
   - [Clément LI](https://www.linkedin.com/in/cl%C3%A9ment-li-a793b4222/) — [UI Programmer - Help develop the AI behaviour of the game]
 
 - Game Designers :
-  - [Samuel NAUD](https://www.linkedin.com/in/s-naud/) — [Vision Owner - Lead Game Designer - System Designer]
+  - [Samuel NAUD](https://www.linkedin.com/in/s-naud/) — [Vision Owner - Lead Game Designer - Co-Producer]
   - [Charles DURUY](https://www.linkedin.com/in/charles-duruy-865b4a353/) — [System Designer]
-  - [Mathys SINNESAEL](https://www.linkedin.com/in/mathys-sinnesael-78396a2b4/) — [System Designer]
-  - [Aiden ROMAND](https://www.linkedin.com/in/aiden-romand/) — [Narrative Designer]
+  - [Mathys SINNESAEL](https://www.linkedin.com/in/mathys-sinnesael-78396a2b4/) — [Combat Designer & Balancing]
+  - [Aiden ROMAND](https://www.linkedin.com/in/aiden-romand/) — [Narrative & Combat Designer]
 
 - Game Artists :
-  - [Camille DARDOIZE](https://www.linkedin.com/in/camilledardoize/) — [Producer / Lead Character Artist]
+  - [Camille DARDOIZE](https://www.linkedin.com/in/camilledardoize/) — [Producer - Lead Game Artist - Character Artist & Creature Artist]
   - [Lou'ann MINIOU](https://www.linkedin.com/in/lou-ann-miniou/) — [VFX Artist]
-  - [Guillaume AUFFRET](https://www.linkedin.com/in/guillaume-auffret-851465343/) — [3D Environment Artist]
-  - [Maëlann LAFAILLETTE](https://www.linkedin.com/in/ma%C3%ABlann-lafaillette-a67a21369/) — [Animator Key Framer]
-  - [Inès TRIBOTE](https://www.linkedin.com/in/in%C3%A8s-tribote-a168122a4/) — [3D Environment Artist]
+  - [Guillaume AUFFRET](https://www.linkedin.com/in/guillaume-auffret-851465343/) — [Environment Artist]
+  - [Maëlann LAFAILLETTE](https://www.linkedin.com/in/ma%C3%ABlann-lafaillette-a67a21369/) — [Animator Key Framer - Character Artist]
+  - [Inès TRIBOTE](https://www.linkedin.com/in/in%C3%A8s-tribote-a168122a4/) — [3D Generalist]
 
 # Contributions
 
