@@ -1,0 +1,18 @@
+#pragma once
+
+#include "CoreMinimal.h"
+#include "NativeGameplayTags.h"
+
+namespace CA_BattlerTags
+{
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler);
+	
+	/** Type */
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler_Type);
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler_Type_Survivor);
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler_Type_Monster);
+	
+	/** Stat */
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler_Stat_HP);
+	CHASSEURAURORE_API UE_DECLARE_GAMEPLAY_TAG_EXTERN(Battler_Stat_Movement);
+}
