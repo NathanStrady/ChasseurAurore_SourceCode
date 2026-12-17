@@ -11,27 +11,30 @@ Le Chasseur d'Aurore is a fifth-year student game development project created at
 Developed in collaboration with:
 
 - Game Programmers : 
-  - [Clément LI](LinkedIn URL) — [UI Programmer]
+  - [Clément LI](LinkedIn URL) — [UI Programmer - Help develop the AI behaviour of the game]
 
 - Game Designers :
-  - [Samuel Naud](LinkedIn URL) — [Role / Contributions]
-  - [Inès Tribote](LinkedIn URL) — [Role / Contributions]
-  - [Name](LinkedIn URL) — [Role / Contributions]
-  - [Name](LinkedIn URL) — [Role / Contributions]
+  - [Samuel NAUD](https://www.linkedin.com/in/s-naud/) — [Vision Owner - Lead Game Designer - System Designer]
+  - [Charles DURUY](https://www.linkedin.com/in/charles-duruy-865b4a353/) — [System Designer]
+  - [Mathys SINNESAEL](https://www.linkedin.com/in/mathys-sinnesael-78396a2b4/) — [System Designer]
+  - [Aiden ROMAND](https://www.linkedin.com/in/aiden-romand/) — [Narrative Designer]
 
 - Game Artists :
-  - [Camille Dardoize](LinkedIn URL) — [Producer / Lead Character Artist]
-  - [Lou'ann Miniou](https://www.linkedin.com/in/lou-ann-miniou/) — [VFX Artist]
-  - [Guillaume Auffret](LinkedIn URL) — [3D Environment Artist]
-  - [Maëlann LAFAILLETTE](https://www.linkedin.com/in/ma%C3%ABlann-lafaillette-a67a21369/) — [Animator - Key Framer]
-  - [Inès Tribote](LinkedIn URL) — [3D Environment Artist]
+  - [Camille DARDOIZE](https://www.linkedin.com/in/camilledardoize/) — [Producer / Lead Character Artist]
+  - [Lou'ann MINIOU](https://www.linkedin.com/in/lou-ann-miniou/) — [VFX Artist]
+  - [Guillaume AUFFRET](https://www.linkedin.com/in/guillaume-auffret-851465343/) — [3D Environment Artist]
+  - [Maëlann LAFAILLETTE](https://www.linkedin.com/in/ma%C3%ABlann-lafaillette-a67a21369/) — [Animator Key Framer]
+  - [Inès TRIBOTE](https://www.linkedin.com/in/in%C3%A8s-tribote-a168122a4/) — [3D Environment Artist]
 
 # Contributions
 
-- **Turn Based Battle System** : Develop a turn based battle system heavily inspired by the Gameplay Ability System of Unreal. The main goal was to implement*
-a system for the game designer to easily create effects and abilities
-- **Procedural Generation (WIP)** :
-- ****
+- **Turn-Based Battle System:** Developed a turn-based combat system heavily inspired by Unreal Engine's Gameplay Ability System (GAS). The main goal was to provide game designers with a flexible framework to easily create and configure abilities and effects.
+  - **Combat Loop:** Implemented the combat loop for a wagon encounter, including enemy phases and mid-round events.
+  - **Ability & Effects System:** Designed a flexible system allowing the creation and management of abilities and gameplay effects.
+
+- **Grid System:** Developed a grid-based system supporting pathfinding, editing, and interaction, serving as the foundation for the game's tactical gameplay.
+
+- **Grid Character Controller:** Developed a controller allowing players to interact with and control characters directly on the tactical grid.
 
 # Technologies
 
