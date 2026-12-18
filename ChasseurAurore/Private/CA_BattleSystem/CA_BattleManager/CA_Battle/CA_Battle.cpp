@@ -492,7 +492,7 @@ void UCA_Battle::ApplyCollisionEffect(const ACA_Battler* Target, TSubclassOf<UCA
 
 	if (UCA_AbilitySystemComponent* const ASC = Target->GetAbilitySystemComponent())
 	{
-		ASC->ApplyEffectToSelf(EffectClass);
+		ASC->BP_ApplyGameEffectToTarget(EffectClass, ASC);
 	}
 }
 
